@@ -1,6 +1,6 @@
 # My Portfolio Website
 
-A modern, responsive portfolio website built with **React** and **Vite**, showcasing my experience, projects, and technical expertise as a Computer Science undergraduate and backend-focused developer.
+A modern, responsive portfolio website built with **React** and **Vite**, showcasing my cloud, platform engineering, DevOps, and backend projects.
 
 ---
 
@@ -13,20 +13,20 @@ This portfolio was converted from the original HTML/CSS/JavaScript into a React 
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn
+- Node.js 22.12+ (22.x LTS)
+- npm
 
 ### Installation & Development
 
 1. **Clone and navigate to the project:**
    ```bash
-   git clone <https://github.com/Senvidu/my-portfolio-website>
-   cd chanithu-portfolio-react
+   git clone https://github.com/Senvidu/my-portfolio-website.git
+   cd my-portfolio-website
    ```
 
 2. **Install dependencies:**
    ```bash
-   npm install
+   npm ci
    ```
 
 3. **Start the development server:**
